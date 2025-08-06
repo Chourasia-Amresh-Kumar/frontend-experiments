@@ -1,0 +1,226 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f0f4f8;
+  font-family: 'Poppins', sans-serif;
+  color: #2e2e2e;
+}
+
+/* Resume Container */
+.resume-page {
+  max-width: 960px;
+  margin: 60px auto;
+  padding: 50px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+/* Header */
+.name {
+  font-size: 42px;
+  font-weight: 700;
+  color: #1f2937;
+  text-align: center;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+
+.location {
+  font-size: 18px;
+  color: #6b7280;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.contact {
+  font-size: 15px;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #374151;
+}
+
+.contact a {
+  color: #0073b1;
+  text-decoration: none;
+  margin: 0 8px;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.contact a:hover {
+  color: #005582;
+  text-decoration: underline;
+}
+
+/* Section structure */
+section {
+  margin-bottom: 50px;
+  border-top: 1px dashed #e0e0e0;
+  padding-top: 40px;
+}
+
+section:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+section h2 {
+  font-size: 26px;
+  color: #1f2937;
+  margin-bottom: 20px;
+  position: relative;
+  padding-left: 16px;
+  font-weight: 600;
+}
+
+section h2::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  font-size: 22px;
+  color: #3498db;
+}
+
+/* Bullet list items */
+section ul {
+  padding-left: 30px;
+  list-style: none;
+}
+
+section ul li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 12px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+section ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  color: #10b981;
+  font-size: 14px;
+}
+
+/* Strong text */
+strong {
+  color: #111827;
+  font-weight: 600;
+}
+
+/* Project Box */
+.project h3 {
+  font-size: 20px;
+  color: #111827;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.project p {
+  font-style: italic;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+/* Tech stack keywords */
+.project ul li strong,
+section ul li strong {
+  background-color: #eef2ff;
+  color: #3730a3;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-family: 'Fira Code', monospace;
+}
+
+/* Skills block styling */
+section ul li span {
+  display: inline-block;
+  margin: 2px 6px 2px 0;
+  padding: 3px 8px;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Fira Code', monospace;
+  color: #111827;
+}
+
+/* Responsive layout */
+@media screen and (max-width: 768px) {
+  .resume-page {
+    padding: 30px;
+  }
+
+  .name {
+    font-size: 28px;
+  }
+
+  .location,
+  .contact {
+    font-size: 14px;
+  }
+
+  section h2 {
+    font-size: 20px;
+  }
+
+  .project h3 {
+    font-size: 18px;
+  }
+}
+
+/* Subtle Animation on Load */
+.resume-page {
+  animation: slideUpFade 0.6s ease;
+}
+
+@keyframes slideUpFade {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Print styling */
+@media print {
+  body {
+    background-color: white;
+    color: black;
+  }
+
+  .resume-page {
+    box-shadow: none;
+    border-radius: 0;
+    padding: 0;
+  }
+
+  section {
+    border-top: none;
+    padding-top: 15px;
+  }
+
+  section h2::before {
+    display: none;
+  }
+
+  a {
+    text-decoration: none;
+    color: black;
+  }
+}
